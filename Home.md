@@ -10,6 +10,6 @@ This is a progressive web application (PWA) with a Nuxt-powered Vue Framework as
 
 If you are reading this, you're either a content administrator or a web developer for the project.
 
-**A content administrator **is someone who edits text, corrects translations, changes audio files, or adds new sections, pages, or other content. If you are a content administrator, check out the content administrator wiki. 
+**A content administrator** is someone who edits text, corrects translations, changes audio files, or adds new sections, pages, or other content. If you are a content administrator, check out the content administrator wiki. 
 
 **A web developer** is someone who manages the code base and technologies, edits the code, and crafts new features and/or page templates. If you are a web developer, check out the web developer wiki.  
