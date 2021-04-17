@@ -7,4 +7,10 @@ _Note: Use the login credentials provided by your organization. Only 1 user is a
 2. Click on the "Content" Tab 
 3. Select a page to edit
 
-If you would like to add a new page, refer to the the web developer wiki. 
+_Note: If you would like to add a new page, refer to the the web developer wiki. _
+
+4. Select text, images, or other content and use the side panel fields to edit that content. 
+
+# How do I change the content of another language?
+
+Content that can be translated has a translation checkmark next to the field. To change the content in another language, use the language selection dropdown menu in the top right corner of the editor. 
