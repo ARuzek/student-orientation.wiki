@@ -1,4 +1,4 @@
-# How do I Update the Web Application Content
+# How do I Update the Web Application Content?
 
 1. Visit the Storyblok space [https://app.storyblok.com/#!/me/spaces/98561/dashboard](https://app.storyblok.com/#!/me/spaces/98561/dashboard)
 
@@ -13,4 +13,6 @@ _Note: If you would like to add a new page, refer to the the web developer wiki.
 
 # How do I change the content of another language?
 
-Content that can be translated has a translation checkmark next to the field. To change the content in another language, use the language selection dropdown menu in the top right corner of the editor. 
+Content that can be translated has a translation checkmark next to the field. To change the content in another language, use the language selection dropdown menu in the top right corner of the editor.
+
+![how to translate text](https://github.com/ARuzek/student-orientation/blob/master/.wiki-attachments/exampleoflanguageselection.jpg?raw=true) 
