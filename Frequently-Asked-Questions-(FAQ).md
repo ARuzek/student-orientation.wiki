@@ -31,6 +31,8 @@ This next part may require a developer, but if you have confidence, feel free to
 
 5. Remember to Save, Commit, and Push
 
+# How do I add a new page?
+
 # How do I add an image?
 
 # How do I add new audio?
