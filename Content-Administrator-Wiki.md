@@ -17,6 +17,8 @@ _Note: Use the login credentials provided by your organization. Only 1 user is a
 
 ## ! VERY IMPORTANT ! Don't forget to click save and publish!
 
+Expect a short 1 minute delay before the website reflects the new changes. If you'd like to view changes before they are published, see FAQ section to learn how to set up Storyblok to show the development environment website instead of the live website. 
+
 # How do I change the content of another language?
 
 Content that can be translated has a translation checkmark next to the field. To change the content in another language, use the language selection dropdown menu in the top right corner of the editor.
