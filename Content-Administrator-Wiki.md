@@ -5,11 +5,15 @@
 _Note: Use the login credentials provided by your organization. Only 1 user is allowed on the free plan._
 
 2. Click on the "Content" Tab 
+
+![content tab](https://github.com/ARuzek/student-orientation/blob/master/.wiki-attachments/contenttab.JPG?raw=true)
+
+
 3. Select a page to edit
 
-_Note: If you would like to add a new page, refer to the the web developer wiki. _
-
 4. Select text, images, or other content and use the side panel fields to edit that content. 
+
+![Edit content](https://github.com/ARuzek/student-orientation/blob/master/.wiki-attachments/editcontent.JPG?raw=true)
 
 # How do I change the content of another language?
 
