@@ -33,6 +33,8 @@ This next part may require a developer, but if you have confidence, feel free to
 
 # How do I add a new page?
 
-# How do I add an image?
+# How do I view the development environment instead of the Live website in Storyblok ?
 
-# How do I add new audio?
+If you want to see changes in real time while editing Storyblok, follow these instructions: 
+
+1. 
